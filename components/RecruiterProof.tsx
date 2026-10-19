@@ -4,11 +4,9 @@ import {
   CheckCircle2, 
   ExternalLink, 
   ShieldCheck, 
-  Layers, 
   Terminal, 
   GitBranch, 
   Sparkles,
-  GitCommit,
   Check
 } from "lucide-react";
 import { GithubIcon } from "./BrandIcons";
@@ -107,7 +105,7 @@ export default function RecruiterProof({ checklist, githubUrl }: RecruiterProofP
             </h3>
 
             <div className="space-y-3">
-              {checklist.map((item, index) => (
+              {checklist.map((item) => (
                 <div
                   key={item.title}
                   className="glass-card p-4 rounded-xl border border-white/[0.07] hover:border-emerald-500/30 transition-all"

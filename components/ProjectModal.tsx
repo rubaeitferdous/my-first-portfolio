@@ -1,14 +1,12 @@
 "use client";
 
 import { useEffect } from "react";
+import Image from "next/image";
 import { 
   X, 
   ExternalLink, 
   CheckCircle2, 
   Sparkles, 
-  AlertCircle, 
-  Shield, 
-  Database, 
   Layers, 
   Code2, 
   Compass,
@@ -123,9 +121,11 @@ export default function ProjectModal({ project, onClose }: ProjectModalProps) {
               2. Live Visual Architecture
             </span>
             <div className="relative rounded-xl overflow-hidden border border-white/[0.1] shadow-lg group">
-              <img
+              <Image
                 src={project.thumbnail}
                 alt={project.title}
+                width={800}
+                height={380}
                 className="w-full h-auto object-cover max-h-[380px]"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-4">

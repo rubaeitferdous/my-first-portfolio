@@ -136,10 +136,10 @@ export default function About({ profile }: AboutProps) {
 
             {/* Location & Contact info card */}
             <div className="p-5 rounded-xl bg-gradient-to-br from-indigo-950/30 via-slate-900/50 to-emerald-950/20 border border-white/[0.08]">
-              <div className="flex items-center justify-between">
+              <div className="flex items-center justify-between gap-3">
                 <div>
                   <div className="text-xs font-semibold text-slate-400">Current Availability</div>
-                  <div className="text-sm font-bold text-emerald-400 mt-0.5">Open for Internships &amp; Roles</div>
+                  <div className="text-sm font-bold text-emerald-400 mt-0.5">{profile.status}</div>
                 </div>
                 <a
                   href="#contact"
@@ -147,6 +147,17 @@ export default function About({ profile }: AboutProps) {
                 >
                   Let&apos;s Connect →
                 </a>
+              </div>
+
+              <div className="mt-4 grid grid-cols-2 gap-3 text-left">
+                <div className="rounded-lg border border-white/[0.06] bg-white/[0.02] p-3">
+                  <div className="text-[10px] uppercase tracking-[0.18em] text-slate-400">Location</div>
+                  <div className="mt-1 text-sm font-semibold text-white">{profile.location}</div>
+                </div>
+                <div className="rounded-lg border border-white/[0.06] bg-white/[0.02] p-3">
+                  <div className="text-[10px] uppercase tracking-[0.18em] text-slate-400">Experience</div>
+                  <div className="mt-1 text-sm font-semibold text-white">{profile.yearsCoding}</div>
+                </div>
               </div>
             </div>
           </div>

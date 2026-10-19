@@ -5,12 +5,9 @@ import {
   X, 
   Download, 
   Printer, 
-  ExternalLink, 
   Mail, 
   MapPin, 
-  Globe, 
   FileText,
-  CheckCircle2,
   Sparkles
 } from "lucide-react";
 import { GithubIcon } from "./BrandIcons";

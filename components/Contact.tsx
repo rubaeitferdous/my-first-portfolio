@@ -6,7 +6,6 @@ import {
   Send, 
   Copy, 
   Check, 
-  Sparkles, 
   MessageSquare,
   Clock,
   ArrowUpRight

@@ -17,8 +17,6 @@ body {
   color: var(--foreground);
   font-feature-settings: "cv02", "cv03", "cv04", "cv11";
   overflow-x: hidden;
-  selection-background-color: #6366f1;
-  selection-color: #ffffff;
 }
 
 ::selection {

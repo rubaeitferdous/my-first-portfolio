@@ -1,6 +1,6 @@
 "use client";
 
-import { ArrowUp, Heart, Code2 } from "lucide-react";
+import { ArrowUp, Code2 } from "lucide-react";
 import { GithubIcon, LinkedinIcon, TwitterIcon } from "./BrandIcons";
 
 interface FooterProps {
