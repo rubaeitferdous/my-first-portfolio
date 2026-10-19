@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="100%" height="100%">
+  <defs>
+    <linearGradient id="auth-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a0c1a" />
+      <stop offset="50%" stop-color="#111638" />
+      <stop offset="100%" stop-color="#070914" />
+    </linearGradient>
+    <linearGradient id="shield-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6366f1" />
+      <stop offset="50%" stop-color="#8b5cf6" />
+      <stop offset="100%" stop-color="#ec4899" />
+    </linearGradient>
+    <linearGradient id="indigo-card" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1e1e38" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#141428" stop-opacity="0.95" />
+    </linearGradient>
+    <filter id="auth-shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#000000" flood-opacity="0.7"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="480" fill="url(#auth-bg)" />
+
+  <!-- Background decorative circuits -->
+  <g stroke="#6366f1" stroke-opacity="0.1" stroke-width="1.5">
+    <circle cx="400" cy="240" r="220" fill="none" stroke-dasharray="6 6" />
+    <circle cx="400" cy="240" r="320" fill="none" stroke-opacity="0.05" />
+  </g>
+
+  <!-- Window container -->
+  <g transform="translate(40, 36)" filter="url(#auth-shadow)">
+    <rect width="720" height="408" rx="16" fill="#0d1124" stroke="#6366f1" stroke-opacity="0.3" stroke-width="1.5" />
+    <!-- Header -->
+    <rect width="720" height="46" rx="16" fill="#080b18" />
+    <line x1="0" y1="46" x2="720" y2="46" stroke="#6366f1" stroke-opacity="0.2" />
+
+    <circle cx="28" cy="23" r="5" fill="#ef4444" />
+    <circle cx="46" cy="23" r="5" fill="#f59e0b" />
+    <circle cx="64" cy="23" r="5" fill="#10b981" />
+
+    <rect x="200" y="10" width="320" height="26" rx="6" fill="#131936" stroke="#6366f1" stroke-opacity="0.25" />
+    <text x="360" y="27" fill="#a5b4fc" font-family="system-ui, sans-serif" font-size="11" text-anchor="middle" font-weight="500">
+      🛡️ northstar-auth-demo.vercel.app
+    </text>
+
+    <!-- Left Column: Auth Visual Status -->
+    <g transform="translate(36, 70)">
+      <rect width="300" height="310" rx="14" fill="url(#indigo-card)" stroke="#6366f1" stroke-opacity="0.2" />
+      
+      <!-- Shield Icon -->
+      <g transform="translate(110, 24)">
+        <circle cx="40" cy="40" r="36" fill="#6366f1" fill-opacity="0.15" />
+        <path d="M40 18 L62 26 C62 50 40 64 40 64 C40 64 18 50 18 26 Z" fill="url(#shield-grad)" />
+        <!-- Keyhole -->
+        <circle cx="40" cy="38" r="4" fill="#ffffff" />
+        <path d="M38 38 L42 38 L44 48 L36 48 Z" fill="#ffffff" />
+      </g>
+
+      <text x="150" y="125" fill="#ffffff" font-family="system-ui, sans-serif" font-size="18" font-weight="700" text-anchor="middle">
+        Northstar Auth Pro
+      </text>
+      <text x="150" y="145" fill="#a5b4fc" font-family="system-ui, sans-serif" font-size="11" text-anchor="middle">
+        Next.js 16 • Better Auth • Resend • MongoDB
+      </text>
+
+      <!-- Checklist pills -->
+      <g transform="translate(24, 165)">
+        <rect width="252" height="32" rx="8" fill="#6366f1" fill-opacity="0.12" stroke="#6366f1" stroke-opacity="0.25" />
+        <circle cx="18" cy="16" r="6" fill="#10b981" />
+        <text x="32" y="20" fill="#e0e7ff" font-family="system-ui, sans-serif" font-size="11" font-weight="600">Email Verification via Resend</text>
+      </g>
+      <g transform="translate(24, 205)">
+        <rect width="252" height="32" rx="8" fill="#6366f1" fill-opacity="0.12" stroke="#6366f1" stroke-opacity="0.25" />
+        <circle cx="18" cy="16" r="6" fill="#10b981" />
+        <text x="32" y="20" fill="#e0e7ff" font-family="system-ui, sans-serif" font-size="11" font-weight="600">Google &amp; GitHub OAuth 2.0</text>
+      </g>
+      <g transform="translate(24, 245)">
+        <rect width="252" height="32" rx="8" fill="#6366f1" fill-opacity="0.12" stroke="#6366f1" stroke-opacity="0.25" />
+        <circle cx="18" cy="16" r="6" fill="#10b981" />
+        <text x="32" y="20" fill="#e0e7ff" font-family="system-ui, sans-serif" font-size="11" font-weight="600">Role-Based Route Guards (RBAC)</text>
+      </g>
+    </g>
+
+    <!-- Right Column: Live Session & Form Mockup -->
+    <g transform="translate(360, 70)">
+      <rect width="324" height="310" rx="14" fill="#080c1d" stroke="#6366f1" stroke-opacity="0.25" />
+
+      <!-- Top Tabs -->
+      <g transform="translate(20, 20)">
+        <rect width="136" height="28" rx="6" fill="#6366f1" />
+        <text x="68" y="18" fill="#ffffff" font-family="system-ui, sans-serif" font-size="11" font-weight="600" text-anchor="middle">Active Session</text>
+        <rect x="146" y="0" width="136" height="28" rx="6" fill="#151a38" />
+        <text x="214" y="18" fill="#818cf8" font-family="system-ui, sans-serif" font-size="11" font-weight="500" text-anchor="middle">Security Logs</text>
+      </g>
+
+      <!-- User Card -->
+      <g transform="translate(20, 68)">
+        <rect width="284" height="64" rx="10" fill="#121838" stroke="#4f46e5" stroke-opacity="0.3" />
+        <circle cx="34" cy="32" r="18" fill="#6366f1" />
+        <text x="34" y="36" fill="#ffffff" font-family="system-ui, sans-serif" font-size="14" font-weight="700" text-anchor="middle">RF</text>
+        <text x="64" y="28" fill="#ffffff" font-family="system-ui, sans-serif" font-size="13" font-weight="700">Rubaeit Ferdous</text>
+        <text x="64" y="44" fill="#818cf8" font-family="system-ui, sans-serif" font-size="10">rubaeitferdous@gmail.com</text>
+        <rect x="220" y="20" width="52" height="22" rx="6" fill="#10b981" fill-opacity="0.2" />
+        <text x="246" y="34" fill="#34d399" font-family="system-ui, sans-serif" font-size="9" font-weight="700" text-anchor="middle">ADMIN</text>
+      </g>
+
+      <!-- Token / Request Stream -->
+      <g transform="translate(20, 146)">
+        <rect width="284" height="138" rx="8" fill="#04060f" stroke="#1f293d" />
+        <text x="14" y="24" fill="#6ee7b7" font-family="monospace" font-size="10">✓ POST /api/auth/sign-in 200 OK</text>
+        <text x="14" y="44" fill="#93c5fd" font-family="monospace" font-size="10">&gt; Token: jwt.aes256.signed</text>
+        <text x="14" y="64" fill="#c084fc" font-family="monospace" font-size="10">&gt; DB: MongoDB session verified</text>
+        <text x="14" y="84" fill="#6ee7b7" font-family="monospace" font-size="10">✓ Resend: Verification email sent</text>
+        <text x="14" y="104" fill="#94a3b8" font-family="monospace" font-size="10">&gt; Status: Authenticated [Role: Admin]</text>
+        <text x="14" y="124" fill="#38bdf8" font-family="monospace" font-size="10">&gt; Next.js 16 Middleware: Allow access</text>
+      </g>
+    </g>
+  </g>
+</svg>

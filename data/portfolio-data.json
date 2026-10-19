@@ -1,0 +1,213 @@
+{
+  "profile": {
+    "name": "S M Rubaeit Ferdus",
+    "nickname": "Himel",
+    "handle": "rubaeitferdous",
+    "role": "Aspiring Full Stack Web Developer",
+    "tagline": "Building Scalable, Production-Grade Web Applications with Next.js, TypeScript & Modern Backend Architectures",
+    "valueProposition": "Bridging polished, fluid frontend user experiences with scalable, authenticated backend systems. Driven by clean code, measurable performance, and real-world utility.",
+    "bio": "I am an aspiring full-stack software engineer based in Bangladesh with a strong foundation in problem-solving and modern web architecture. My journey spans from low-level systems programming in C/C++ to mastering React, Next.js App Router, and TypeScript. I am currently diving deep into backend engineering — designing robust RESTful APIs, authentication workflows, and database models with Node.js, Express, and MongoDB. I believe that proof always beats promises: every project I build is deployed live, solves a real need, and features clean, defensible code.",
+    "avatar": "https://avatars.githubusercontent.com/u/142800864?v=4",
+    "location": "Dhaka, Bangladesh",
+    "status": "Available for Full-Time Roles & Internships",
+    "statusType": "open",
+    "email": "rubaeitferdous@gmail.com",
+    "github": "https://github.com/rubaeitferdous",
+    "twitter": "https://x.com/rubaeitf",
+    "linkedin": "https://linkedin.com/in/rubaeitferdous",
+    "yearsCoding": "2+ Years",
+    "stats": [
+      { "label": "GitHub Repositories", "value": "39+", "subtext": "Active public & private codebases" },
+      { "label": "Full-Stack Core Stack", "value": "MERN + Next", "subtext": "React, Next.js, Node, MongoDB" },
+      { "label": "Commit Discipline", "value": "Consistent", "subtext": "Continuous delivery on GitHub" },
+      { "label": "Production Deploys", "value": "100%", "subtext": "Every flagship project live" }
+    ]
+  },
+  "skills": {
+    "frontend": [
+      { "name": "Next.js 16 / App Router", "level": "Advanced", "category": "Framework", "highlight": "Server Components, Server Actions, Route Handlers, ISR" },
+      { "name": "React 19", "level": "Advanced", "category": "UI Library", "highlight": "Hooks, Context API, Compound Components, Suspense" },
+      { "name": "TypeScript", "level": "Proficient", "category": "Language", "highlight": "Type safety, Generics, Interfaces, Discriminated Unions" },
+      { "name": "JavaScript (ES6+)", "level": "Advanced", "category": "Language", "highlight": "Async/Await, Closures, DOM/BOM, Event Loop" },
+      { "name": "Tailwind CSS", "level": "Advanced", "category": "Styling", "highlight": "Custom tokens, Responsive design, Glassmorphism" },
+      { "name": "DaisyUI & HeroUI", "level": "Proficient", "category": "Component Kits", "highlight": "Rapid prototyping & theme systems" },
+      { "name": "HTML5 / Semantic Web", "level": "Advanced", "category": "Core", "highlight": "Accessibility, SEO meta tags, Semantic structure" },
+      { "name": "CSS3 / Modern Layouts", "level": "Advanced", "category": "Core", "highlight": "Flexbox, CSS Grid, Keyframe animations" }
+    ],
+    "backend": [
+      { "name": "Node.js", "level": "Intermediate", "category": "Runtime", "highlight": "RESTful endpoints, asynchronous I/O, middleware" },
+      { "name": "Express.js", "level": "Intermediate", "category": "Framework", "highlight": "Routing, middleware chains, error handling" },
+      { "name": "MongoDB & Mongoose", "level": "Intermediate", "category": "Database", "highlight": "Document schema design, CRUD, aggregation pipelines" },
+      { "name": "Better Auth & NextAuth", "level": "Proficient", "category": "Security", "highlight": "Session management, OAuth, Magic links, Role guards" },
+      { "name": "REST API Architecture", "level": "Proficient", "category": "Architecture", "highlight": "CRUD principles, status codes, query validation" },
+      { "name": "Resend API", "level": "Proficient", "category": "Email & Comms", "highlight": "Transactional emails, verification tokens" }
+    ],
+    "tools": [
+      { "name": "Git & GitHub", "level": "Advanced", "category": "VCS", "highlight": "Branching, Pull requests, Git flow, conventional commits" },
+      { "name": "Vercel & Netlify", "level": "Advanced", "category": "Deployment", "highlight": "CI/CD pipelines, custom domains, serverless edge" },
+      { "name": "VS Code & Antigravity", "level": "Advanced", "category": "Editor", "highlight": "Debugging, extensions, terminal workflow" },
+      { "name": "Postman", "level": "Proficient", "category": "API Testing", "highlight": "Endpoint debugging, environment variables" },
+      { "name": "Vite & Turbopack", "level": "Proficient", "category": "Bundlers", "highlight": "Lightning-fast HMR and optimized builds" },
+      { "name": "C / C++ & Python", "level": "Intermediate", "category": "Languages", "highlight": "Algorithmic thinking, data structures, scripting" }
+    ],
+    "currentlyMastering": [
+      { "name": "Next.js Advanced Caching", "description": "Unstable_cache, Tagged revalidation, Dynamic IO" },
+      { "name": "Prisma ORM & PostgreSQL", "description": "Relational data modeling, migrations, foreign keys" },
+      { "name": "Redis & Rate Limiting", "description": "In-memory caching and request throttling" },
+      { "name": "Docker & Containerization", "description": "Microservices isolation and production environments" }
+    ]
+  },
+  "projects": [
+    {
+      "id": "bazar-dor",
+      "title": "বাজার দর (BazarDor)",
+      "subtitle": "Bangla Grocery & Daily Commodity Price Marketplace",
+      "oneLiner": "A real-time price monitoring marketplace helping consumers combat daily food inflation with verified market trends and bilingual discovery.",
+      "category": "Full Stack",
+      "featured": true,
+      "badge": "Flagship Project",
+      "thumbnail": "/projects/bazar-dor.svg",
+      "liveUrl": "https://bazar-dor-rubaeitferdous.vercel.app/",
+      "githubUrl": "https://github.com/rubaeitferdous/bazar-dor-rubaeitferdous",
+      "techStack": ["Next.js 16", "TypeScript", "Tailwind CSS", "DaisyUI", "BetterAuth", "MongoDB", "React Hot Toast"],
+      "recruiterFormula": {
+        "realProblem": "Rapid price fluctuations in local Bangladeshi wet markets make daily budgeting unpredictable for ordinary families.",
+        "realUsersData": "Live catalog of daily essentials (rice, lentils, poultry, seasonal vegetables, edible oil) with actual market rates and categorical filters.",
+        "authAndRoles": "Protected product detail routes, secure credentials signup/login via BetterAuth, with role separation for community price contributors and consumers.",
+        "surprisingFeature": "Dynamic Live Price Fluctuation Ticker that calculates daily percentage changes (+/-) with color-coded trend indicators and high-contrast Bengali UI.",
+        "whatIWouldImprove": "Implement an automated daily price aggregation web scraper for governmental TCP rates and a SMS alert subscription for sharp price drops."
+      },
+      "keyFeatures": [
+        "Live animated price ticker showcasing today's top gainers and price drops",
+        "Category navigation & instant client-side filtering for household staples",
+        "Authentication-protected detailed inspection view with historical price logs",
+        "Bengali-first localized typography and mobile-optimized touch interface",
+        "Seamless session persistence backed by MongoDB"
+      ]
+    },
+    {
+      "id": "northstar-auth",
+      "title": "Northstar Auth Pro",
+      "subtitle": "Full-Stack Authentication & Identity Gateway",
+      "oneLiner": "Production-grade authentication infrastructure featuring email verification, session tokens, password resets, and multi-provider social OAuth.",
+      "category": "Auth & Systems",
+      "featured": true,
+      "badge": "Security & Architecture",
+      "thumbnail": "/projects/northstar-auth.svg",
+      "liveUrl": "https://github.com/rubaeitferdous/nextjs-better-auth-pro",
+      "githubUrl": "https://github.com/rubaeitferdous/nextjs-better-auth-pro",
+      "techStack": ["Next.js 16", "React 19", "Better Auth", "MongoDB Atlas", "Resend API", "HeroUI", "Tailwind CSS"],
+      "recruiterFormula": {
+        "realProblem": "Implementing reliable, secure authentication with transactional emails, role permissions, and token revocation from scratch is notoriously bug-prone.",
+        "realUsersData": "Full user management dashboard with active session listings, device identification, profile updates, and role-based permissions.",
+        "authAndRoles": "Better Auth integration supporting Google/GitHub OAuth, salted credentials, email verification OTP/magic links, and admin/user access scopes.",
+        "surprisingFeature": "Zero-trust session synchronization proxy that self-heals expired cookies across client components and Server Actions seamlessly.",
+        "whatIWouldImprove": "Add Passkey / WebAuthn biometric login and multi-factor authenticator app (TOTP) support."
+      },
+      "keyFeatures": [
+        "Full email verification lifecycle powered by transactional Resend API",
+        "Protected profile management dashboard with live user metadata mutation",
+        "Seamless social OAuth integration (Google & GitHub) with fallback credentials",
+        "Tamper-proof encrypted session cookies with MongoDB token stores",
+        "Modern HeroUI component architecture with fluid input micro-animations"
+      ]
+    },
+    {
+      "id": "fitlog-tracker",
+      "title": "FitLog Tracker",
+      "subtitle": "Kinetic Workout Planner & Metabolic Training Log",
+      "oneLiner": "A streamlined strength training companion for planning 5-lift daily workouts with real-time calorie burn summation and persistent logging.",
+      "category": "Frontend & TS",
+      "featured": true,
+      "badge": "High Utility App",
+      "thumbnail": "/projects/fitlog.svg",
+      "liveUrl": "https://github.com/rubaeitferdous/b14-a6-fit-log-rubaeitferdous-final",
+      "githubUrl": "https://github.com/rubaeitferdous/b14-a6-fit-log-rubaeitferdous-final",
+      "techStack": ["Next.js App Router", "React", "TypeScript", "Tailwind CSS", "Workers API", "LocalStorage Sync"],
+      "recruiterFormula": {
+        "realProblem": "Gym-goers frequently abandon complex tracking apps that require too many taps or lose input when refreshing at the squat rack.",
+        "realUsersData": "Comprehensive exercise catalog grouped by muscle group, equipment type, target duration, and estimated MET burn rates.",
+        "authAndRoles": "Offline-first persistent local storage synchronization ensuring zero data loss even during network disconnections in the gym.",
+        "surprisingFeature": "Dynamic 5-lift capacity constraint engine with real-time cumulative calorie burn & total duration calculation as items are queued or completed.",
+        "whatIWouldImprove": "Introduce Supabase cloud synchronization with historic 1-Rep Max (1RM) progression charts using Chart.js."
+      },
+      "keyFeatures": [
+        "Interactive exercise card browser with muscle group and equipment filters",
+        "Dedicated workout specification drawer with execution instructions",
+        "Live metrics dashboard computing real-time energy expenditure and workout time",
+        "Saved workouts library with multi-criteria sorting (calories, rating, time)",
+        "Fully responsive touch gestures optimized for one-handed mobile gym use"
+      ]
+    },
+    {
+      "id": "bpl-dream-team",
+      "title": "Dream BPL XI",
+      "subtitle": "Interactive Fantasy Cricket Auction & Squad Builder",
+      "oneLiner": "Dynamic sports team builder simulation enforcing strict league salary caps, international player quotas, and role balance validation.",
+      "category": "Frontend & TS",
+      "featured": false,
+      "badge": "Interactive Engine",
+      "thumbnail": "/projects/bpl-dream.svg",
+      "liveUrl": "https://github.com/rubaeitferdous/my-dream-bpl-team-rubaeitferdous",
+      "githubUrl": "https://github.com/rubaeitferdous/my-dream-bpl-team-rubaeitferdous",
+      "techStack": ["React", "TypeScript", "Tailwind CSS", "Vite", "Interactive State Engine"],
+      "recruiterFormula": {
+        "realProblem": "Managing auction budgets and complex squad composition limits in fantasy tournaments requires tedious mental math.",
+        "realUsersData": "Accurate player profiles with real-world BPL statistics, bidding price tags, batting/bowling roles, and national origin flags.",
+        "authAndRoles": "Interactive team manager state tracking purse allowance, player contracts, and roster eligibility.",
+        "surprisingFeature": "Real-time squad constraint validation engine that prevents overspending, strictly caps overseas players at 4, and alerts when role minimums aren't met.",
+        "whatIWouldImprove": "Add multiplayer peer-to-peer live draft auction room using WebSockets."
+      },
+      "keyFeatures": [
+        "Real-time purse / coin balance deduction and refund upon player removal",
+        "Strict foreign player limit checking with immediate visual toast warnings",
+        "Player role breakdown counter (Batsman, Bowler, All-Rounder, Wicket Keeper)",
+        "Instant squad roster summary export with total valuation analysis",
+        "High-performance state handling with TypeScript interfaces"
+      ]
+    }
+  ],
+  "recruiterChecklist": [
+    {
+      "title": "Live, Working Demos",
+      "status": "Verified",
+      "desc": "No broken links or local-only source code. Key projects are hosted on Vercel with live URLs recruiters can test immediately."
+    },
+    {
+      "title": "Real Problems, Zero Generic Clones",
+      "status": "Verified",
+      "desc": "No generic tutorial to-do apps. Built practical solutions like market commodity trackers, auth gateways, and kinetic logs."
+    },
+    {
+      "title": "Clean, Readable TypeScript & Architecture",
+      "status": "Verified",
+      "desc": "Modular folder structures, descriptive variable naming, strong TypeScript typing, and clean git commit messages."
+    },
+    {
+      "title": "Auth, Roles & Data Persistence",
+      "status": "Verified",
+      "desc": "Hands-on implementation of BetterAuth, MongoDB persistence, protected routes, session cookies, and role-based permissions."
+    },
+    {
+      "title": "One Story Across GitHub & Portfolio",
+      "status": "Verified",
+      "desc": "Synchronized project titles, descriptions, and outcomes directly matching public GitHub repositories."
+    }
+  ],
+  "experienceEducation": {
+    "education": [
+      {
+        "degree": "Aspiring Full Stack Web Developer",
+        "institution": "Programming Hero / Self-Directed Engineering",
+        "period": "2024 - Present",
+        "description": "Intensive hands-on engineering track focusing on modern JavaScript/TypeScript, React 19, Next.js 16, backend REST APIs, MongoDB, and production cloud deployments."
+      },
+      {
+        "degree": "Higher Secondary Certificate (HSC) & Computer Science Fundamentals",
+        "institution": "Bangladesh",
+        "period": "Foundations",
+        "description": "Core background in problem solving, algorithms, data structures, and computer science concepts in C, C++, and Python."
+      }
+    ]
+  }
+}

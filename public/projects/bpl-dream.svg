@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="100%" height="100%">
+  <defs>
+    <linearGradient id="cricket-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1728" />
+      <stop offset="50%" stop-color="#0f2642" />
+      <stop offset="100%" stop-color="#060e1a" />
+    </linearGradient>
+    <linearGradient id="cricket-card" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#142c4c" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#0e1f36" stop-opacity="0.95" />
+    </linearGradient>
+    <filter id="cricket-shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#000000" flood-opacity="0.7"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="480" fill="url(#cricket-bg)" />
+
+  <!-- Cricket pitch faint design -->
+  <g stroke="#38bdf8" stroke-opacity="0.08" stroke-width="1.5">
+    <ellipse cx="400" cy="240" rx="360" ry="200" fill="none" />
+    <rect x="340" y="160" width="120" height="160" rx="6" fill="none" stroke-dasharray="4 4" />
+  </g>
+
+  <g transform="translate(40, 36)" filter="url(#cricket-shadow)">
+    <rect width="720" height="408" rx="16" fill="#091422" stroke="#0284c7" stroke-opacity="0.35" stroke-width="1.5" />
+    <rect width="720" height="46" rx="16" fill="#050c17" />
+    <line x1="0" y1="46" x2="720" y2="46" stroke="#0284c7" stroke-opacity="0.2" />
+
+    <circle cx="28" cy="23" r="5" fill="#ef4444" />
+    <circle cx="46" cy="23" r="5" fill="#f59e0b" />
+    <circle cx="64" cy="23" r="5" fill="#10b981" />
+
+    <rect x="200" y="10" width="320" height="26" rx="6" fill="#0e223b" stroke="#0284c7" stroke-opacity="0.3" />
+    <text x="360" y="27" fill="#7dd3fc" font-family="system-ui, sans-serif" font-size="11" text-anchor="middle" font-weight="500">
+      🏏 my-dream-bpl-team.surge.sh
+    </text>
+
+    <!-- Top Auction Status Bar -->
+    <g transform="translate(24, 64)">
+      <!-- Purse Left -->
+      <g transform="translate(0, 0)">
+        <rect width="210" height="68" rx="10" fill="#0c1f36" stroke="#0284c7" stroke-opacity="0.3" />
+        <circle cx="34" cy="34" r="18" fill="#eab308" fill-opacity="0.2" />
+        <text x="34" y="40" fill="#fde047" font-size="18" text-anchor="middle">🪙</text>
+        <text x="64" y="30" fill="#0284c7" font-family="system-ui, sans-serif" font-size="11" font-weight="600">PURSE REMAINING</text>
+        <text x="64" y="52" fill="#38bdf8" font-family="system-ui, sans-serif" font-size="18" font-weight="800">$1,450,000</text>
+      </g>
+
+      <!-- Squad Count -->
+      <g transform="translate(231, 0)">
+        <rect width="210" height="68" rx="10" fill="#0c1f36" stroke="#0284c7" stroke-opacity="0.3" />
+        <circle cx="34" cy="34" r="18" fill="#38bdf8" fill-opacity="0.2" />
+        <text x="34" y="40" fill="#38bdf8" font-size="18" text-anchor="middle">👥</text>
+        <text x="64" y="30" fill="#0284c7" font-family="system-ui, sans-serif" font-size="11" font-weight="600">SELECTED PLAYERS</text>
+        <text x="64" y="52" fill="#7dd3fc" font-family="system-ui, sans-serif" font-size="18" font-weight="800">7 / 11 Squad</text>
+      </g>
+
+      <!-- Overseas Quota -->
+      <g transform="translate(462, 0)">
+        <rect width="210" height="68" rx="10" fill="#0c1f36" stroke="#0284c7" stroke-opacity="0.3" />
+        <circle cx="34" cy="34" r="18" fill="#10b981" fill-opacity="0.2" />
+        <text x="34" y="40" fill="#34d399" font-size="18" text-anchor="middle">🌍</text>
+        <text x="64" y="30" fill="#0284c7" font-family="system-ui, sans-serif" font-size="11" font-weight="600">OVERSEAS QUOTA</text>
+        <text x="64" y="52" fill="#4ade80" font-family="system-ui, sans-serif" font-size="18" font-weight="800">2 / 4 Foreign Max</text>
+      </g>
+    </g>
+
+    <!-- Player Cards Row -->
+    <g transform="translate(24, 150)">
+      <rect width="210" height="232" rx="12" fill="url(#cricket-card)" stroke="#0284c7" stroke-opacity="0.3" />
+      <rect x="14" y="14" width="182" height="96" rx="8" fill="#071424" />
+      <text x="105" y="66" fill="#38bdf8" font-size="34" text-anchor="middle">🏏</text>
+      <text x="14" y="134" fill="#ffffff" font-family="system-ui, sans-serif" font-size="15" font-weight="700">Shakib Al Hasan</text>
+      <text x="14" y="152" fill="#7dd3fc" font-family="system-ui, sans-serif" font-size="11">All-Rounder • Bangladesh 🇧🇩</text>
+      <text x="14" y="180" fill="#fde047" font-family="system-ui, sans-serif" font-size="16" font-weight="800">Price: $450,000</text>
+      <rect x="14" y="196" width="182" height="24" rx="6" fill="#10b981" fill-opacity="0.3" stroke="#10b981" stroke-opacity="0.5" />
+      <text x="105" y="212" fill="#86efac" font-family="system-ui, sans-serif" font-size="10" font-weight="700" text-anchor="middle">✓ SQUAD CAPTAIN</text>
+    </g>
+
+    <g transform="translate(255, 150)">
+      <rect width="210" height="232" rx="12" fill="url(#cricket-card)" stroke="#0284c7" stroke-opacity="0.3" />
+      <rect x="14" y="14" width="182" height="96" rx="8" fill="#071424" />
+      <text x="105" y="66" fill="#38bdf8" font-size="34" text-anchor="middle">🎯</text>
+      <text x="14" y="134" fill="#ffffff" font-family="system-ui, sans-serif" font-size="15" font-weight="700">Mustafizur Rahman</text>
+      <text x="14" y="152" fill="#7dd3fc" font-family="system-ui, sans-serif" font-size="11">Fast Bowler • Bangladesh 🇧🇩</text>
+      <text x="14" y="180" fill="#fde047" font-family="system-ui, sans-serif" font-size="16" font-weight="800">Price: $380,000</text>
+      <rect x="14" y="196" width="182" height="24" rx="6" fill="#10b981" fill-opacity="0.3" stroke="#10b981" stroke-opacity="0.5" />
+      <text x="105" y="212" fill="#86efac" font-family="system-ui, sans-serif" font-size="10" font-weight="700" text-anchor="middle">✓ SELECTED</text>
+    </g>
+
+    <g transform="translate(486, 150)">
+      <rect width="210" height="232" rx="12" fill="url(#cricket-card)" stroke="#0284c7" stroke-opacity="0.3" />
+      <rect x="14" y="14" width="182" height="96" rx="8" fill="#071424" />
+      <text x="105" y="66" fill="#38bdf8" font-size="34" text-anchor="middle">💥</text>
+      <text x="14" y="134" fill="#ffffff" font-family="system-ui, sans-serif" font-size="15" font-weight="700">Nicholas Pooran</text>
+      <text x="14" y="152" fill="#7dd3fc" font-family="system-ui, sans-serif" font-size="11">Wicketkeeper-Bat • Overseas 🏝️</text>
+      <text x="14" y="180" fill="#fde047" font-family="system-ui, sans-serif" font-size="16" font-weight="800">Price: $420,000</text>
+      <rect x="14" y="196" width="182" height="24" rx="6" fill="#0284c7" fill-opacity="0.3" stroke="#0284c7" stroke-opacity="0.5" />
+      <text x="105" y="212" fill="#bae6fd" font-family="system-ui, sans-serif" font-size="10" font-weight="700" text-anchor="middle">+ ADD TO SQUAD</text>
+    </g>
+  </g>
+</svg>
