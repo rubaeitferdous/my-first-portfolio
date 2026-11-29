@@ -19,7 +19,7 @@ export default function Projects({ projects }: ProjectsProps) {
   const [selectedCategory, setSelectedCategory] = useState<string>("All");
   const [activeProject, setActiveProject] = useState<ProjectItem | null>(null);
 
-  const categories = ["All", "Full Stack", "Auth & Systems", "Frontend & TS"];
+  const categories = ["All", ...Array.from(new Set(projects.map((p) => p.category)))];
 
   const filteredProjects = selectedCategory === "All"
     ? projects

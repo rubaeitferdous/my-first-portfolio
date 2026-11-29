@@ -56,15 +56,13 @@ ${data.profile.bio}
 - Tools: Git, GitHub, Vercel, Postman, Vite, Turbopack, VS Code
 
 ## Featured Full-Stack Projects
-1. বাজার দর (BazarDor) - https://bazar-dor-rubaeitferdous.vercel.app/
-   - Bangla grocery & daily commodity price marketplace built with Next.js 16, TypeScript, BetterAuth, and MongoDB.
-   - Features animated real-time commodity tickers, role-based price verifications, and protected product inspection.
-
-2. Northstar Auth Pro - https://github.com/rubaeitferdous/nextjs-better-auth-pro
-   - Full-stack production auth starter with Better Auth, Resend email verification, Google/GitHub OAuth, and encrypted session cookies.
-
-3. FitLog Tracker - https://github.com/rubaeitferdous/b14-a6-fit-log-rubaeitferdous-final
-   - Kinetic workout planner with 5-lift daily routine capacity limit, real-time metabolic energy calculation, and offline local storage sync.
+${data.projects
+  .map(
+    (proj, idx) => `${idx + 1}. ${proj.title} - ${proj.liveUrl || proj.githubUrl}
+   - ${proj.oneLiner}
+   - ${proj.recruiterFormula.surprisingFeature}`
+  )
+  .join("\n\n")}
 
 ## Education
 - ${data.experienceEducation.education[0]?.degree} - ${data.experienceEducation.education[0]?.institution}

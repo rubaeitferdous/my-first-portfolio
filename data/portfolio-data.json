@@ -59,13 +59,94 @@
   },
   "projects": [
     {
+      "id": "rentara",
+      "title": "Rentara",
+      "subtitle": "Full-Stack Equipment Rental Marketplace & Escrow Platform",
+      "oneLiner": "A full-stack equipment rental marketplace connecting contractors, media producers, and event organizers with verified owners, featuring Stripe checkout escrow and role-governed portals.",
+      "category": "Full Stack",
+      "featured": true,
+      "badge": "Flagship Project",
+      "thumbnail": "/projects/rentara.svg",
+      "liveUrl": "https://rentara-client.vercel.app/",
+      "githubUrl": "https://github.com/rubaeitferdous/rentara-client",
+      "techStack": ["Next.js 16", "TypeScript", "Tailwind CSS v4", "shadcn/ui", "BetterAuth", "Stripe", "Express 5", "MongoDB", "Recharts", "Framer Motion"],
+      "recruiterFormula": {
+        "realProblem": "Industrial contractors, media crews, and event teams struggle to find verified equipment with transparent daily/weekly/monthly pricing and secure payment handling.",
+        "realUsersData": "Live equipment catalog with server-side full-text search, multi-criteria filtering (category, rental horizon, price bounds, stock), and server-side pagination.",
+        "authAndRoles": "BetterAuth with MongoDB adapter & Google OAuth 2.0, zero-flash SSR route guards (requireUser/requireRole), a Next.js JWT bridge (/api/token) for Express 5, and separate Customer, Owner, and Admin portals.",
+        "surprisingFeature": "End-to-end Stripe Checkout escrow paired with an Admin Analytics Engine (Recharts monthly volume, catalog moderation queue, and global transaction ledger) plus automated node-cron jobs on the Express server.",
+        "whatIWouldImprove": "Add real-time WebSocket chat between equipment owners and renters and automated Stripe Connect payouts for verified owners."
+      },
+      "keyFeatures": [
+        "Server-side full-text search, multi-criteria filtering, sorting, and URL-synced pagination",
+        "Stripe Checkout escrow integration with automated payment confirmation (/payment/success)",
+        "BetterAuth + Google OAuth with Next.js JWT bridge (/api/token) for Express 5 API authorization",
+        "Role-based Customer, Owner, and Admin dashboards with Recharts analytics and moderation queue",
+        "Persistent light/dark theme toggle and ImgBB cloud image upload for listings and profiles"
+      ]
+    },
+    {
+      "id": "hireloop",
+      "title": "HireLoop",
+      "subtitle": "Full-Stack Job Portal, Application Tracker & Recruitment SaaS",
+      "oneLiner": "A modern recruitment platform with company profiles, job discovery, application lifecycle tracking, saved jobs, subscription billing, and an admin telemetry dashboard.",
+      "category": "SaaS & Analytics",
+      "featured": true,
+      "badge": "Full-Stack SaaS",
+      "thumbnail": "/projects/hireloop.svg",
+      "liveUrl": "https://hireloop-client-xi-eight.vercel.app",
+      "githubUrl": "https://github.com/rubaeitferdous/hireloop-client",
+      "techStack": ["Next.js 16", "React 19", "TypeScript", "shadcn/ui", "BetterAuth", "Express 5", "MongoDB", "Recharts", "Framer Motion"],
+      "recruiterFormula": {
+        "realProblem": "Job seekers and hiring teams often juggle fragmented spreadsheets for tracking applications, saved roles, company profiles, and hiring analytics.",
+        "realUsersData": "Structured REST API powering /jobs, /companies, /applications, /saved-jobs, /users, /subscriptions, /payments, and /admin/stats with MongoDB persistence.",
+        "authAndRoles": "BetterAuth with @better-auth/mongo-adapter managing authenticated candidate and admin sessions across Next.js 16 App Router and Express 5.",
+        "surprisingFeature": "Unified recruitment loop combining application tracking, saved-job bookmarking, subscription/payment endpoints, and Recharts-powered admin telemetry in one cohesive shadcn/ui interface.",
+        "whatIWouldImprove": "Add resume PDF parsing and automated keyword match scoring between candidate profiles and job descriptions."
+      },
+      "keyFeatures": [
+        "Full job & company directory backed by a modular Express 5 + MongoDB REST API",
+        "Application submission and status tracking alongside one-click saved jobs",
+        "Subscription and payment workflows (/subscriptions, /payments) for recruitment tiers",
+        "Admin statistics dashboard (/admin/stats) with Recharts data visualizations",
+        "Accessible shadcn/ui component architecture with Framer Motion transitions"
+      ]
+    },
+    {
+      "id": "neighbournest",
+      "title": "NeighbourNest (HelpingHands BD)",
+      "subtitle": "Community Service Events & Volunteer Platform",
+      "oneLiner": "A community-driven platform helping people in Bangladesh discover, organize, join, and track local social service events like cleanups, tree planting, and donation drives.",
+      "category": "Auth & Systems",
+      "featured": true,
+      "badge": "Community Platform",
+      "thumbnail": "/projects/neighbournest.svg",
+      "liveUrl": "https://neighbournest-eight.vercel.app/",
+      "githubUrl": "https://github.com/rubaeitferdous/neighbour_nest_web",
+      "techStack": ["Next.js 16", "React 19", "TypeScript", "Tailwind CSS v4", "DaisyUI 5", "BetterAuth", "Express 5", "MongoDB", "jose JWT"],
+      "recruiterFormula": {
+        "realProblem": "Local civic and volunteer initiatives in Bangladesh lack a dedicated hub where neighbors can easily publish events, RSVP, and coordinate participation.",
+        "realUsersData": "Live upcoming events feed, event creation forms, and personal dashboards tracking both created and joined community events.",
+        "authAndRoles": "BetterAuth (email/password + Google OAuth) with a proxy.js request interceptor guarding private routes and jose JWT verification on the Express 5 server.",
+        "surprisingFeature": "Seamless cross-service security architecture: BetterAuth handles user sessions in Next.js while jose-verified JWTs authorize mutations on the decoupled Express + MongoDB backend.",
+        "whatIWouldImprove": "Add interactive neighborhood map clustering and automated event reminder notifications."
+      },
+      "keyFeatures": [
+        "Discover upcoming community cleanups, tree planting days, and donation drives",
+        "Authenticated event creation and one-click volunteer joining workflow",
+        "Personal tracker for events created and events joined",
+        "proxy.js route protection paired with jose JWT verification on Express 5",
+        "Light/dark DaisyUI theme toggle with SweetAlert2 & React Hot Toast feedback"
+      ]
+    },
+    {
       "id": "bazar-dor",
       "title": "বাজার দর (BazarDor)",
       "subtitle": "Bangla Grocery & Daily Commodity Price Marketplace",
       "oneLiner": "A real-time price monitoring marketplace helping consumers combat daily food inflation with verified market trends and bilingual discovery.",
       "category": "Full Stack",
       "featured": true,
-      "badge": "Flagship Project",
+      "badge": "Bilingual Marketplace",
       "thumbnail": "/projects/bazar-dor.svg",
       "liveUrl": "https://bazar-dor-rubaeitferdous.vercel.app/",
       "githubUrl": "https://github.com/rubaeitferdous/bazar-dor-rubaeitferdous",
@@ -75,7 +156,7 @@
         "realUsersData": "Live catalog of daily essentials (rice, lentils, poultry, seasonal vegetables, edible oil) with actual market rates and categorical filters.",
         "authAndRoles": "Protected product detail routes, secure credentials signup/login via BetterAuth, with role separation for community price contributors and consumers.",
         "surprisingFeature": "Dynamic Live Price Fluctuation Ticker that calculates daily percentage changes (+/-) with color-coded trend indicators and high-contrast Bengali UI.",
-        "whatIWouldImprove": "Implement an automated daily price aggregation web scraper for governmental TCP rates and a SMS alert subscription for sharp price drops."
+        "whatIWouldImprove": "Implement an automated daily price aggregation web scraper for governmental TCB rates and an SMS alert subscription for sharp price drops."
       },
       "keyFeatures": [
         "Live animated price ticker showcasing today's top gainers and price drops",
@@ -83,87 +164,6 @@
         "Authentication-protected detailed inspection view with historical price logs",
         "Bengali-first localized typography and mobile-optimized touch interface",
         "Seamless session persistence backed by MongoDB"
-      ]
-    },
-    {
-      "id": "northstar-auth",
-      "title": "Northstar Auth Pro",
-      "subtitle": "Full-Stack Authentication & Identity Gateway",
-      "oneLiner": "Production-grade authentication infrastructure featuring email verification, session tokens, password resets, and multi-provider social OAuth.",
-      "category": "Auth & Systems",
-      "featured": true,
-      "badge": "Security & Architecture",
-      "thumbnail": "/projects/northstar-auth.svg",
-      "liveUrl": "https://github.com/rubaeitferdous/nextjs-better-auth-pro",
-      "githubUrl": "https://github.com/rubaeitferdous/nextjs-better-auth-pro",
-      "techStack": ["Next.js 16", "React 19", "Better Auth", "MongoDB Atlas", "Resend API", "HeroUI", "Tailwind CSS"],
-      "recruiterFormula": {
-        "realProblem": "Implementing reliable, secure authentication with transactional emails, role permissions, and token revocation from scratch is notoriously bug-prone.",
-        "realUsersData": "Full user management dashboard with active session listings, device identification, profile updates, and role-based permissions.",
-        "authAndRoles": "Better Auth integration supporting Google/GitHub OAuth, salted credentials, email verification OTP/magic links, and admin/user access scopes.",
-        "surprisingFeature": "Zero-trust session synchronization proxy that self-heals expired cookies across client components and Server Actions seamlessly.",
-        "whatIWouldImprove": "Add Passkey / WebAuthn biometric login and multi-factor authenticator app (TOTP) support."
-      },
-      "keyFeatures": [
-        "Full email verification lifecycle powered by transactional Resend API",
-        "Protected profile management dashboard with live user metadata mutation",
-        "Seamless social OAuth integration (Google & GitHub) with fallback credentials",
-        "Tamper-proof encrypted session cookies with MongoDB token stores",
-        "Modern HeroUI component architecture with fluid input micro-animations"
-      ]
-    },
-    {
-      "id": "fitlog-tracker",
-      "title": "FitLog Tracker",
-      "subtitle": "Kinetic Workout Planner & Metabolic Training Log",
-      "oneLiner": "A streamlined strength training companion for planning 5-lift daily workouts with real-time calorie burn summation and persistent logging.",
-      "category": "Frontend & TS",
-      "featured": true,
-      "badge": "High Utility App",
-      "thumbnail": "/projects/fitlog.svg",
-      "liveUrl": "https://github.com/rubaeitferdous/b14-a6-fit-log-rubaeitferdous-final",
-      "githubUrl": "https://github.com/rubaeitferdous/b14-a6-fit-log-rubaeitferdous-final",
-      "techStack": ["Next.js App Router", "React", "TypeScript", "Tailwind CSS", "Workers API", "LocalStorage Sync"],
-      "recruiterFormula": {
-        "realProblem": "Gym-goers frequently abandon complex tracking apps that require too many taps or lose input when refreshing at the squat rack.",
-        "realUsersData": "Comprehensive exercise catalog grouped by muscle group, equipment type, target duration, and estimated MET burn rates.",
-        "authAndRoles": "Offline-first persistent local storage synchronization ensuring zero data loss even during network disconnections in the gym.",
-        "surprisingFeature": "Dynamic 5-lift capacity constraint engine with real-time cumulative calorie burn & total duration calculation as items are queued or completed.",
-        "whatIWouldImprove": "Introduce Supabase cloud synchronization with historic 1-Rep Max (1RM) progression charts using Chart.js."
-      },
-      "keyFeatures": [
-        "Interactive exercise card browser with muscle group and equipment filters",
-        "Dedicated workout specification drawer with execution instructions",
-        "Live metrics dashboard computing real-time energy expenditure and workout time",
-        "Saved workouts library with multi-criteria sorting (calories, rating, time)",
-        "Fully responsive touch gestures optimized for one-handed mobile gym use"
-      ]
-    },
-    {
-      "id": "bpl-dream-team",
-      "title": "Dream BPL XI",
-      "subtitle": "Interactive Fantasy Cricket Auction & Squad Builder",
-      "oneLiner": "Dynamic sports team builder simulation enforcing strict league salary caps, international player quotas, and role balance validation.",
-      "category": "Frontend & TS",
-      "featured": false,
-      "badge": "Interactive Engine",
-      "thumbnail": "/projects/bpl-dream.svg",
-      "liveUrl": "https://github.com/rubaeitferdous/my-dream-bpl-team-rubaeitferdous",
-      "githubUrl": "https://github.com/rubaeitferdous/my-dream-bpl-team-rubaeitferdous",
-      "techStack": ["React", "TypeScript", "Tailwind CSS", "Vite", "Interactive State Engine"],
-      "recruiterFormula": {
-        "realProblem": "Managing auction budgets and complex squad composition limits in fantasy tournaments requires tedious mental math.",
-        "realUsersData": "Accurate player profiles with real-world BPL statistics, bidding price tags, batting/bowling roles, and national origin flags.",
-        "authAndRoles": "Interactive team manager state tracking purse allowance, player contracts, and roster eligibility.",
-        "surprisingFeature": "Real-time squad constraint validation engine that prevents overspending, strictly caps overseas players at 4, and alerts when role minimums aren't met.",
-        "whatIWouldImprove": "Add multiplayer peer-to-peer live draft auction room using WebSockets."
-      },
-      "keyFeatures": [
-        "Real-time purse / coin balance deduction and refund upon player removal",
-        "Strict foreign player limit checking with immediate visual toast warnings",
-        "Player role breakdown counter (Batsman, Bowler, All-Rounder, Wicket Keeper)",
-        "Instant squad roster summary export with total valuation analysis",
-        "High-performance state handling with TypeScript interfaces"
       ]
     }
   ],
