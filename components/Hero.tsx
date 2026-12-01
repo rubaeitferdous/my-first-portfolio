@@ -129,9 +129,10 @@ export default function Hero({ profile, onOpenResume }: HeroProps) {
                     <Image
                       src={profile.avatar}
                       alt={profile.name}
-                      width={56}
-                      height={56}
-                      className="w-14 h-14 rounded-full border-2 border-indigo-500/40 object-cover shadow-md"
+                      width={64}
+                      height={64}
+                      priority
+                      className="w-16 h-16 rounded-full border-2 border-indigo-500/40 object-cover shadow-md"
                     />
                     <span className="absolute bottom-0 right-0 w-3.5 h-3.5 bg-emerald-500 rounded-full border-2 border-[#090d16]" />
                   </div>
@@ -179,7 +180,7 @@ export default function Hero({ profile, onOpenResume }: HeroProps) {
                     key={stat.label}
                     className="p-3.5 rounded-xl bg-white/[0.02] border border-white/[0.06] hover:border-white/[0.12] transition-colors"
                   >
-                    <div className="text-2xl font-extrabold text-white font-mono tracking-tight text-transparent bg-clip-text bg-gradient-to-r from-indigo-200 to-emerald-200">
+                    <div className="text-2xl font-extrabold font-mono tracking-tight text-transparent bg-clip-text bg-gradient-to-r from-indigo-200 to-emerald-200">
                       {stat.value}
                     </div>
                     <div className="text-xs font-medium text-slate-200 mt-0.5">

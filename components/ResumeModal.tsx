@@ -89,7 +89,7 @@ ${data.projects
           <div className="flex items-center gap-2">
             <FileText className="w-4 h-4 text-indigo-400" />
             <span className="text-sm font-semibold text-white">
-              Resume Preview (Slide 5: One-Click Verified)
+              Resume Preview
             </span>
           </div>
 

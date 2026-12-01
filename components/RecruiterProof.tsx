@@ -20,6 +20,39 @@ interface RecruiterProofProps {
 export default function RecruiterProof({ checklist, githubUrl }: RecruiterProofProps) {
   const pinnedRepos = [
     {
+      name: "rentara-client",
+      displayName: "rentara-client",
+      desc: "Full-stack equipment rental marketplace with Stripe escrow, BetterAuth, Express 5 & MongoDB",
+      language: "TypeScript",
+      langColor: "#3178c6",
+      stars: 1,
+      forks: 0,
+      link: "https://github.com/rubaeitferdous/rentara-client",
+      demo: "https://rentara-client.vercel.app/"
+    },
+    {
+      name: "hireloop-client",
+      displayName: "hireloop-client",
+      desc: "Full-stack job portal & recruitment SaaS with Stripe billing, shadcn/ui, Express 5 & MongoDB",
+      language: "TypeScript",
+      langColor: "#3178c6",
+      stars: 1,
+      forks: 0,
+      link: "https://github.com/rubaeitferdous/hireloop-client",
+      demo: "https://hireloop-client-xi-eight.vercel.app"
+    },
+    {
+      name: "neighbour_nest_web",
+      displayName: "neighbour_nest_web",
+      desc: "Community service events platform with BetterAuth, jose JWT verification & Express 5 API",
+      language: "TypeScript",
+      langColor: "#3178c6",
+      stars: 1,
+      forks: 0,
+      link: "https://github.com/rubaeitferdous/neighbour_nest_web",
+      demo: "https://neighbournest-eight.vercel.app/"
+    },
+    {
       name: "bazar-dor-rubaeitferdous",
       displayName: "bazar-dor",
       desc: "Bangla daily grocery & commodity price tracker with live tickers, BetterAuth & MongoDB",
@@ -29,39 +62,6 @@ export default function RecruiterProof({ checklist, githubUrl }: RecruiterProofP
       forks: 0,
       link: "https://github.com/rubaeitferdous/bazar-dor-rubaeitferdous",
       demo: "https://bazar-dor-rubaeitferdous.vercel.app/"
-    },
-    {
-      name: "nextjs-better-auth-pro",
-      displayName: "nextjs-better-auth-pro",
-      desc: "Full-stack authentication starter with Next.js 16, React 19, Resend emails & MongoDB",
-      language: "JavaScript",
-      langColor: "#f1e05a",
-      stars: 1,
-      forks: 0,
-      link: "https://github.com/rubaeitferdous/nextjs-better-auth-pro",
-      demo: "https://github.com/rubaeitferdous/nextjs-better-auth-pro"
-    },
-    {
-      name: "b14-a6-fit-log-rubaeitferdous-final",
-      displayName: "fitlog-tracker",
-      desc: "Kinetic workout planner with real-time calorie calculation & local storage synchronization",
-      language: "JavaScript",
-      langColor: "#f1e05a",
-      stars: 1,
-      forks: 0,
-      link: "https://github.com/rubaeitferdous/b14-a6-fit-log-rubaeitferdous-final",
-      demo: "https://github.com/rubaeitferdous/b14-a6-fit-log-rubaeitferdous-final"
-    },
-    {
-      name: "my-dream-bpl-team-rubaeitferdous",
-      displayName: "my-dream-bpl-team",
-      desc: "Fantasy cricket squad auction engine with purse cap & overseas quota validation",
-      language: "TypeScript",
-      langColor: "#3178c6",
-      stars: 0,
-      forks: 0,
-      link: "https://github.com/rubaeitferdous/my-dream-bpl-team-rubaeitferdous",
-      demo: "https://github.com/rubaeitferdous/my-dream-bpl-team-rubaeitferdous"
     }
   ];
 
@@ -81,7 +81,7 @@ export default function RecruiterProof({ checklist, githubUrl }: RecruiterProofP
         <div className="flex flex-col items-start max-w-3xl mb-14">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-cyan-500/10 border border-cyan-500/20 text-xs font-semibold text-cyan-400 mb-3">
             <ShieldCheck className="w-3.5 h-3.5" />
-            <span>05 / RECRUITER AUDIT (PDF SLIDES 4, 8 &amp; 11)</span>
+            <span>05 / ENGINEERING &amp; GITHUB PROOF</span>
           </div>
           <h2 className="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
             Inside a Recruiter&apos;s Mind:{" "}
@@ -136,7 +136,7 @@ export default function RecruiterProof({ checklist, githubUrl }: RecruiterProofP
             <div className="p-4 rounded-xl bg-indigo-950/30 border border-indigo-500/25 space-y-2 mt-4">
               <span className="text-xs font-semibold text-indigo-300 uppercase tracking-wide flex items-center gap-1.5">
                 <GitBranch className="w-3.5 h-3.5" />
-                Slide 11: One Story, Three Platforms
+                One Story, Three Platforms
               </span>
               <p className="text-xs text-slate-300 leading-relaxed">
                 Resume, LinkedIn, and Portfolio stay in sync — presenting the same project titles, actual technical outcomes, and defensible architectures.
@@ -149,7 +149,7 @@ export default function RecruiterProof({ checklist, githubUrl }: RecruiterProofP
             <div className="flex items-center justify-between">
               <h3 className="text-lg font-bold text-white flex items-center gap-2">
                 <GithubIcon className="w-4 h-4 text-indigo-400" />
-                Your GitHub Is Your Second Resume (Slide 8)
+                Your GitHub Is Your Second Resume
               </h3>
               <a
                 href={githubUrl}

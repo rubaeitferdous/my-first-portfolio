@@ -34,7 +34,7 @@ export default function Projects({ projects }: ProjectsProps) {
           <div className="max-w-2xl">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-indigo-500/10 border border-indigo-500/20 text-xs font-semibold text-indigo-400 mb-3">
               <Sparkles className="w-3.5 h-3.5" />
-              <span>04 / FEATURED WORK (PDF SLIDE 6 &amp; 7)</span>
+              <span>04 / FEATURED WORK</span>
             </div>
             <h2 className="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
               Production Projects That{" "}
@@ -136,7 +136,7 @@ export default function Projects({ projects }: ProjectsProps) {
                   <div className="p-3 rounded-xl bg-amber-500/[0.06] border border-amber-500/20 text-xs">
                     <span className="text-amber-400 font-semibold flex items-center gap-1.5 mb-1">
                       <Sparkles className="w-3.5 h-3.5" />
-                      One Surprising Feature (Slide 7):
+                      Standout Engineering Feature:
                     </span>
                     <p className="text-slate-300 line-clamp-2">
                       {project.recruiterFormula.surprisingFeature}

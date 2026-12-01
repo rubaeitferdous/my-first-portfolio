@@ -85,7 +85,7 @@ export default function About({ profile }: AboutProps) {
                   &ldquo;Resumes are skimmed in seconds; portfolios are explored in minutes. A live portfolio proves you can ship real, working software.&rdquo;
                 </p>
                 <p className="text-xs text-indigo-300 not-italic font-semibold">
-                  — Recruiter Principle (Slide 3)
+                  — Engineering Principle
                 </p>
               </div>
             </div>
@@ -96,7 +96,7 @@ export default function About({ profile }: AboutProps) {
                 "Clean, defensive TypeScript code",
                 "100% Deployed & mobile-responsive",
                 "Full-stack auth & MongoDB persistence",
-                "5-Section Pitch Deck READMEs",
+                "Detailed architecture READMEs",
                 "Zero placeholder / to-do clones",
                 "Continuous Git commit discipline"
               ].map((item) => (

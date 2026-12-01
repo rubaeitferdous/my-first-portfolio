@@ -51,7 +51,7 @@ export default function ProjectModal({ project, onClose }: ProjectModalProps) {
               {project.badge}
             </span>
             <span className="text-xs text-slate-400 font-mono">
-              Slide-9 Pitch Deck Format
+              Architecture Case Study
             </span>
           </div>
 
@@ -180,7 +180,7 @@ export default function ProjectModal({ project, onClose }: ProjectModalProps) {
                 <Sparkles className="w-3.5 h-3.5" />
                 4. Recruiter Formula: &quot;The One Surprising Feature&quot;
               </span>
-              <span className="text-[11px] font-mono text-slate-400">Slide 7 Compliant</span>
+              <span className="text-[11px] font-mono text-slate-400">Production Verified</span>
             </div>
 
             {/* The Killer Surprising Feature Box */}

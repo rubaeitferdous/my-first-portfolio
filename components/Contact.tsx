@@ -55,7 +55,7 @@ export default function Contact({ profile }: ContactProps) {
         <div className="flex flex-col items-start max-w-3xl mb-14">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-indigo-500/10 border border-indigo-500/20 text-xs font-semibold text-indigo-400 mb-3">
             <Mail className="w-3.5 h-3.5" />
-            <span>06 / GET IN TOUCH (PDF SLIDE 5)</span>
+            <span>06 / GET IN TOUCH</span>
           </div>
           <h2 className="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
             Let&apos;s Build Something{" "}
